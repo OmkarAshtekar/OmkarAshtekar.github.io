@@ -537,7 +537,7 @@ kbd {
   margin-top: 2px;
 }
 
-/* Frameless Blended Portrait (no box, blends smoothly into the strip below) */
+/* Frameless Flush Portrait (sits cleanly on the strip below with luminous teal halo) */
 .hero-portrait {
   position: relative;
   display: flex;
@@ -550,11 +550,25 @@ kbd {
 .hero-portrait::before {
   content: "";
   position: absolute;
-  inset: 4% 8% 12%;
+  inset: 2% 4% 8%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(45, 212, 191, 0.16) 0%, transparent 68%);
-  filter: blur(30px);
+  background: radial-gradient(
+    circle at 50% 44%,
+    rgba(45, 212, 191, 0.28) 0%,
+    rgba(45, 212, 191, 0.1) 42%,
+    transparent 72%
+  );
+  filter: blur(26px);
   pointer-events: none;
+}
+
+[data-theme="light"] .hero-portrait::before {
+  background: radial-gradient(
+    circle at 50% 44%,
+    rgba(13, 148, 136, 0.18) 0%,
+    rgba(13, 148, 136, 0.06) 44%,
+    transparent 72%
+  );
 }
 
 .portrait-blended {
@@ -562,13 +576,10 @@ kbd {
   z-index: 1;
   width: 100%;
   max-width: 470px;
-  max-height: 540px;
+  height: 500px;
   object-fit: cover;
   object-position: center top;
   display: block;
-  /* Pure bottom fade keeps shoulders & face crisp while dissolving torso into the strip below */
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
 }
 
 .portrait-ghost {
@@ -1965,7 +1976,7 @@ kbd {
   .hero-grid { grid-template-columns: 1fr; gap: 20px; }
   .hero-copy { padding-bottom: 12px; }
   .hero-portrait { min-height: 300px; }
-  .portrait-blended { max-width: 340px; max-height: 400px; }
+  .portrait-blended { max-width: 340px; height: 370px; }
   .header-socials { padding-left: 8px; gap: 2px; }
   .brand-group { gap: 8px; }
   .brand { font-size: 0.92rem; }
