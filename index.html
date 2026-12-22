@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Omkar Ashtekar — Backend Developer with 3+ years of experience in Go (Golang), Python, PostgreSQL, Docker, and AWS microservices." />
+  <meta property="og:title" content="Omkar Ashtekar — Backend Developer" />
+  <meta property="og:description" content="Work experience, skills, featured project DocPulse, engineering articles, and contact form." />
+  <meta property="og:type" content="website" />
+  <title>Omkar Ashtekar — Backend Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0D10'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%232DD4BF' font-family='sans-serif' font-weight='800' font-size='14'%3EOA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand" aria-label="Omkar Ashtekar home">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="nav-brand">Omkar Ashtekar</span>
+        </a>
+        <div class="header-socials" id="header-socials" aria-label="Social media profiles"></div>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="cmd-trigger" type="button" aria-label="Open quick jump menu">
+          <span>Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero (Warm, Approachable Portrait Card + Social Symbols) -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="availability-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="hero-availability">Available for backend engineering opportunities</span>
+          </div>
+
+          <h1 class="hero-title reveal" id="hero-headline">
+            Hi, I'm Omkar Ashtekar.
+          </h1>
+
+          <p class="hero-role-line reveal" id="hero-role-line">
+            Go &amp; Python — Full-Stack Developer — Problem Solver
+          </p>
+
+          <p class="hero-subtitle reveal" id="hero-subheadline">
+            I build scalable, resilient backend systems and clean full-stack web apps — from Go microservices and PostgreSQL search to modern APIs and cloud-native products.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View featured project</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in touch</a>
+          </div>
+        </div>
+
+        <!-- Frameless Portrait Area (blends smoothly directly into the page background) -->
+        <div class="hero-portrait reveal" id="hero-portrait" aria-label="Omkar Ashtekar portrait"></div>
+      </div>
+    </section>
+
+    <!-- Organizations Strip -->
+    <section class="orgs-strip" aria-label="Organizations worked with">
+      <div class="container orgs-strip-inner">
+        <span class="strip-label">Experience &amp; teams</span>
+        <ul class="org-logos" id="org-logos"></ul>
+      </div>
+    </section>
+
+    <!-- 01 / Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / Experience</span>
+          <h2 class="section-title">Work experience</h2>
+          <p class="section-desc">
+            Growing from Java full-stack intern to owning Go microservices and cloud deployments for GE Aerospace at Capgemini.
+          </p>
+        </div>
+
+        <div class="experience-list" id="experience-list"></div>
+
+        <!-- Certifications Only -->
+        <div class="edu-section reveal">
+          <h3 class="sub-heading">Certifications</h3>
+          <div class="edu-grid" id="cert-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Skills Section (Moved directly after Experience) -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / Capabilities</span>
+          <h2 class="section-title">Skills &amp; technical stack</h2>
+          <p class="section-desc">
+            Organized honestly by depth — covering my production Go, Python, and AWS toolkit alongside technologies powering DocPulse.
+          </p>
+        </div>
+
+        <div class="legend-row reveal" id="skill-legend">
+          <button type="button" class="legend-pill is-active" data-level="all">All skills</button>
+          <button type="button" class="legend-pill" data-level="Core"><span class="dot dot-core"></span>Core</button>
+          <button type="button" class="legend-pill" data-level="Working"><span class="dot dot-working"></span>Working</button>
+          <button type="button" class="legend-pill" data-level="Exploring"><span class="dot dot-exploring"></span>Exploring</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03 / Personal Projects Section (Featured Showcase Card with Image + Hover-to-Play Video) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / Personal Project</span>
+          <h2 class="section-title">What I'm building</h2>
+          <p class="section-desc">
+            A closer look at my flagship backend project — hover over the preview image to watch the demo video once attached, or click Explore for the full architecture breakdown.
+          </p>
+        </div>
+
+        <div class="featured-projects-stack" id="projects-container"></div>
+      </div>
+    </section>
+
+    <!-- 04 / Engineering Blogs & Articles Section (Square Card Grid with Cover Images) -->
+    <section class="section section-alt" id="writing">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-index">04 / Writing</span>
+            <h2 class="section-title">Engineering blogs &amp; articles</h2>
+            <p class="section-desc">
+              Practical lessons from building Go microservices, hybrid search in PostgreSQL, and cloud deployments.
+            </p>
+          </div>
+          <div class="filter-group" id="blog-filters" role="group" aria-label="Filter articles by topic"></div>
+        </div>
+
+        <div class="blog-grid" id="blog-grid"></div>
+      </div>
+    </section>
+
+    <!-- 05 / Contact Section (Real Interactive Contact Form) -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div class="contact-info">
+            <span class="section-index">05 / Contact</span>
+            <h2 class="contact-title">Let's talk backend, roles, or ideas.</h2>
+            <p class="section-desc">
+              Hiring for a backend-focused full-stack developer, curious about DocPulse, or want to collaborate? Send a message using the form and I'll get back to you.
+            </p>
+
+            <div class="hero-socials" id="contact-socials" aria-label="Social profiles"></div>
+          </div>
+
+          <!-- Simple Contact Form (Name, Email, Message) -->
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" placeholder="Your name" required />
+            </div>
+
+            <div class="form-row">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="form-row">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Tell me a little about the role, project, or question..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="cf-submit">
+              <span>Send message</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+              </svg>
+            </button>
+
+            <p class="form-feedback" id="cf-feedback" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">© 2026 Omkar Ashtekar · Backend Developer</p>
+      <p class="footer-note">Edit <code>data/portfolio.js</code> to add your photo, demo video, links &amp; blog posts.</p>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Drawer -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="drawer" role="document">
+      <div class="drawer-header">
+        <span class="section-index" id="project-modal-meta">Case Study</span>
+        <button type="button" class="icon-btn" data-close-modal="project-modal" aria-label="Close case study">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-content" id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Blog Reader Modal -->
+  <div class="modal-backdrop" id="blog-modal" hidden role="dialog" aria-modal="true" aria-labelledby="blog-modal-title">
+    <div class="reader-modal" role="document">
+      <div class="reader-progress" id="reader-progress" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <span class="section-index" id="blog-modal-meta">Article</span>
+        <button type="button" class="icon-btn" data-close-modal="blog-modal" aria-label="Close article">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="reader-scroll" id="blog-modal-scroll">
+        <article class="reader-content" id="blog-modal-body"></article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Jump Command Palette (Ctrl/Cmd + K) -->
+  <div class="modal-backdrop cmd-backdrop" id="cmd-modal" hidden role="dialog" aria-modal="true" aria-label="Quick jump menu">
+    <div class="cmd-dialog" role="document">
+      <div class="cmd-input-wrap">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input type="text" id="cmd-input" placeholder="Jump to section, project, or article..." autocomplete="off" />
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/portfolio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
