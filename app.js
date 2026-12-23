@@ -598,6 +598,7 @@
           });
           if (!resp.ok) throw new Error("Request failed");
           showFeedback("Thanks for reaching out! Your message has been sent.");
+          showToast("Message sent!");
           form.reset();
         } catch {
           showFeedback("Could not send right now — please try again shortly.", true);

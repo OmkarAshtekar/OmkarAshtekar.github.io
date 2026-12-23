@@ -23,10 +23,8 @@ window.PORTFOLIO_DATA = {
     // 2. Set portraitUrl below to "assets/profile.png"
     portraitUrl: "assets/profile.png",
     email: "odashtekar@gmail.com",
-    // Optional: paste a Formspree or Web3Forms endpoint here for silent in-page form submission.
-    // Example: "https://formspree.io/f/your-id"
-    // When left blank, submitting the form validates inputs and opens a pre-filled email draft.
-    formEndpoint: "",
+    // Formspree endpoint for direct in-page contact form submissions
+    formEndpoint: "https://formspree.io/f/mnpvobwp",
     socials: [
       { id: "github", label: "GitHub", url: "https://github.com/OmkarAshtekar", handle: "github.com/OmkarAshtekar" },
       { id: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/omkarashtekar/", handle: "linkedin.com/in/omkarashtekar" },
